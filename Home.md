@@ -1,1 +1,1 @@
-Welcome to the Enchanting-Tweaks wiki!
+Config documentation: [here](https://github.com/kpzip/Enchanting-Tweaks/wiki/Config)
