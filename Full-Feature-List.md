@@ -4,7 +4,7 @@ A list of all of the features present in Enchanting Tweaks.
 
 ### Optional Features
 
-These options can also be adjusted in the configuration file:
+These options can be adjusted in the [configuration file](https://github.com/kpzip/Enchanting-Tweaks/wiki/Config):
 
 - Whether or not the Anvil level limit (The "TOO EXPENSIVE!" text) should apply
 - Whether or not only maximum level enchanted books should appear in the creative inventory (This will automatically turn on for enchantments with a max level > 15)
@@ -20,7 +20,7 @@ These options can also be adjusted in the configuration file:
 
 ### Enchantment MaxLevel and Exclusivity options
 
-Certain properties can be adjusted via the configuration file such as:
+These properties can be modified in the [configuration file](https://github.com/kpzip/Enchanting-Tweaks/wiki/Config):
 
 - The maximum obtainable level of enchantments
 - Which enchantments can or cannot be combined
@@ -29,3 +29,4 @@ Certain properties can be adjusted via the configuration file such as:
 ### Other Features
 
 - Roman Numerals are now calculated properly (No more enchantment.level.\<large number\>)
+- Enchantment Descriptions can be viewed when pressing shift and hovering over an enchanted item. (Hold ctrl to see applicable items)
