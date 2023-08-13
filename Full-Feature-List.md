@@ -28,4 +28,4 @@ Certain properties can be adjusted via the configuration file such as:
 
 ### Other Features
 
-- Roman Numerals are now calculated properly (No more enchantment.level.<large number>)
+- Roman Numerals are now calculated properly (No more enchantment.level.\<large number\>)
