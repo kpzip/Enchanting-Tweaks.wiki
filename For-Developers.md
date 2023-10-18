@@ -38,9 +38,7 @@ Enchantment Java File:
 ```java
 public class ExampleEnchantment extends Enchantment implements CustomApplicabilityTooltipProvider {
     
-    /*
-     *Other Code Here
-     */
+    //--------Snip--------
     
     //How you might have implemented this function
     @Override
